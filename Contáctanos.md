@@ -1,4 +1,4 @@
-# Contacto
+
 En caso de que se quiera consultar algún tema sobre el proyecto o se requiera comunicar con alguno de los creadores del sistema se puede hacer mediante las siguientes direcciones: 
 
 - Chávez Solorio Rogelio Jesús (al18760466@ite.edu.mx) 
