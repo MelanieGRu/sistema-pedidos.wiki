@@ -1,0 +1,2 @@
+# Sistema-Pedidos
+Este proyecto tiene la finalidad de tener un sistema eficiente de inventario en el cual se pueda tener un conteo preciso de los diferentes objetos que se almacenan, además de diversas funciones que permiten a la institución tener un manejo de información necesaria para cualquier percance que pueda ocurrir en el futuro.
