@@ -1,4 +1,4 @@
-En esta sección se desplegaran en forma de tarjetas los pedidos que los usuarios envíen a través de el [sistema-tienda](https://github.com/MelanieGRu/sistema-tienda) , básicamente aquí se almacenaran requerimientos inexistente, comentarios o objetos faltantes en el inventario. 
+En esta sección se desplegaran en forma de tarjetas los pedidos que los usuarios envíen a través de el [sistema-tienda](https://github.com/MelanieGRu/sistema-tienda) en estas tarjetas se desplegara toda la información del usuario que realizo el pedido, básicamente aquí se almacenaran requerimientos inexistente, comentarios o objetos faltantes en el inventario. 
 
 ![pedidos](https://user-images.githubusercontent.com/102711649/201868577-4c1d857b-944b-48c8-be47-da78dc5563f7.PNG)
 
