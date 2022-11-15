@@ -5,7 +5,7 @@ La primera sección que aparecerá será la pantalla de inicio, la cual esta con
 
 >Pantalla de Inicio 1.1
 
-su principal función es el actuar como una pequeña guía rápida que ayude al usuario a tener un mejor entendimiento del sistema. 
+Su principal función es el actuar como una pequeña guía rápida que ayude al usuario a tener un mejor entendimiento del sistema. 
 
 ![inicio2](https://user-images.githubusercontent.com/102711649/201841996-562ee114-4d06-4396-a776-00ddee62a100.PNG)
 >Pantalla de Inicio 1.2
