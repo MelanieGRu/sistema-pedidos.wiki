@@ -1,0 +1,1 @@
+Una vez que se accede al sistema la primera pantalla que aparecerá será el formulario de log in, en el cual tendrás que introducir tus credenciales las cuales te dan la autorización para entrar al sistema en si, estas credenciales serán brindadas por el personal encargado de administrar el sistema. 
