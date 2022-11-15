@@ -18,5 +18,6 @@
     * [Usuarios](https://github.com/MelanieGRu/sistema-pedidos/wiki/Usuarios)
        * [Como crear un usuario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Usuarios#como-crear-un-usuario)
        * [Como editar un usuario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Usuarios#como-editar-un-usuario)
+       * [Como eliminar un usuario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Usuarios#como-eliminar-un-usuario)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-pedidos/wiki/Contáctanos)
 
