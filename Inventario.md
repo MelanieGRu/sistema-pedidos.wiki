@@ -63,3 +63,31 @@ una vez presionado "Eliminar" podrás notar que el elemento correspondiente ya n
 </div>
 
 >Tabla con elemento eliminado
+
+## Como editar un elemento del inventario
+
+Para editar un elemento del inventario tienes que hacer clic en el botón del lápiz que se encuentra en la sección acciones de la tabla como se puede observar en la siguiente imagen: 
+
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201856139-f4a7d5d3-7986-4624-9517-c457c03a97c5.png">
+</div>
+
+>Botón "lápiz" para editar
+
+Una vez presionado se desplegara un formulario con los datos actuales del elemento dentro del inventario, aquí ya podrás cambiarlos a tu gusto coo en el siguiente ejemplo:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201856683-15b06d56-567b-4223-af57-71ab18d885d7.PNG">
+</div>
+
+>Formulario editable
+
+Una vez modifiques el formulario a tu gusta solo deberás presionar el botón "modificar" y podrás ver como en la tabla principal se habrán cambiado los atributos que modificaste, como se puede observar en la tabla resultante: 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201857891-b3d6cfd3-534f-42d1-a3ba-c3111d5213a6.PNG">
+</div>
+
+>Tabla modificada
+
