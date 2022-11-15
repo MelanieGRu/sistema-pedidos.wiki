@@ -22,7 +22,7 @@ Para rechazar un pedido tendrás que hacer clic en el botón rojo llamado "recha
 
 >Ventana emergente para rechazar pedidos.
 
-Una vez hayas presionado "rechazar" en la ventana emergente, la tarjeta cambiara a un color rojo así indicando que dicho pedido fue rechazado:
+Una vez hayas presionado "rechazar" en la ventana emergente, la tarjeta cambiara a un color rojo así indicando que dicho pedido fue rechazado, además si añadiste un comentario este se adjuntara a la misma tarjeta :
 
 <div align="center" >
 <img src="https://user-images.githubusercontent.com/102711649/201874974-dcf5f104-fd67-48fa-8e93-5f08cf595301.PNG">
@@ -38,6 +38,14 @@ Para aceptar un pedido tendrás que hacer clic en el botón rojo llamado "Acepta
 </div>
 
 >Ventana emergente para aceptar pedidos.
+
+Una vez hayas presionado "Aceptar" en la ventana emergente, la tarjeta cambiara a un color verde así indicando que dicho pedido fue aceptado, además si añadiste un comentario este se adjuntara a la misma tarjeta:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201877124-eb3b77e2-ee67-4f85-8420-1ad908cefc68.PNG">
+</div>
+
+>Tarjeta de un pedido aceptado
 
 
 
