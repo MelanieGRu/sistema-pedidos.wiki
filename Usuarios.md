@@ -47,3 +47,30 @@ Una vez hayas terminado de editar el formulario tendrás que hacer clic en el bo
 
 >Tabla con el usuario modificado
 
+## Como eliminar un usuario
+
+Para eliminar un usuario tendrás que hacer clic en el botón con icono de "Bote de basura" el cual se encuentra en la sección editar de la tabla "Cuentas creadas": 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/202045773-dd111a68-0a4d-48f5-9ac8-ef5648093cb4.png">
+</div>
+
+>Botón para eliminar una cuenta 
+
+Una vez presionado el botón para eliminar, se te desplegara una ventana emergente con la información del usuario que quieres eliminar, si estas seguro de eliminar al susodicho usuario tendrás que confirmar su eliminación presionando el botón "Eliminar", como se puede observar a continuación: 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/202046252-001856d3-2e41-4d83-8486-00a9d6a5ee8d.PNG">
+</div>
+
+>Ventana emergente para eliminar un usuario 
+
+Ya que hayas presionado el botón eliminar, podrás observar como el usuario eliminado desapareció de la tabla "Cuentas Creadas":
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/202046534-4823de29-b48a-4b43-a466-64876071b77e.PNG">
+</div>
+
+>Tabla actualizada con el usuario eliminado 
+
+
