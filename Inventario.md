@@ -39,3 +39,27 @@ Ya que se presiona el botón "crear" el ítem introducido se desplegara en la ta
 >Tabla actualizada con el nuevo objeto 
 
 ## Como eliminar un objeto del inventario 
+Para eliminar un elemento de el inventario tienes que presionar el icono de bote de basura que se encuentra en la sección acciones de la tabla principal como se puede observar a continuación:
+
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201852438-83e241c6-c5a0-4bfb-ad32-9641c98a60ac.png">
+</div>
+
+>Botón para borrar un objeto del inventario 
+
+Una vez se haya presionado, se desplegara una pantalla que te preguntara si quieres eliminar el elemento correspondiente, si estas seguro sobre eliminar el mismo solo tienes que dar clic en el botón "Eliminar":
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201853295-cab69f68-099d-4d6f-9265-5776095e61cd.PNG">
+</div>
+
+>Pantalla desplegable para eliminar elementos
+
+una vez presionado "Eliminar" podrás notar que el elemento correspondiente ya no se encuentra en la tabla principal:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201853679-37246469-165d-45f3-b301-c60a439a4d4a.PNG">
+</div>
+
+>Tabla con elemento eliminado
