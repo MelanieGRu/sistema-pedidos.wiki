@@ -9,5 +9,5 @@
        * [Como eliminar un elemento del inventario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inventario#como-eliminar-un-objeto-del-inventario)
        * [Como editar un elemento del inventario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inventario#como-editar-un-elemento-del-inventario)
     * [Categorías](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías)
+       * [Como editar una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-crear-una-categoría)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-pedidos/wiki/Contáctanos)
-
