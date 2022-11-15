@@ -22,3 +22,28 @@ Una vez se hayan llenado los campos solo tendrás que presionar el botón crear,
 
 >Ejemplo de usuario creado
 
+## Como editar un usuario
+Para editar un usuario tendrás que hacer clic en el botón con icono de "Lápiz" el cual se encuentra en la sección editar de la tabla "Cuentas creadas": 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/202042832-e8c3f80d-7d61-4c63-a62e-2ac68cfec1cb.png">
+</div>
+
+>Botón para editar un usuario
+
+Una vez presionado el botón para editar, se te desplegara una ventana emergente con un formulario modificable en el cual podrás cambiar la información del usuario correspondiente a tu voluntad, como se puede observar a continuación: 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/202044008-c808bc5a-8aba-4bd1-b1c0-240df35fa69d.PNG">
+</div>
+
+>Formulario con la función de editar un usuario 
+
+Una vez hayas terminado de editar el formulario tendrás que hacer clic en el botón "Modificar" y podrás ver como el usuario con la información actualizada se despliega en la tabla "Cuentas Creadas"
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/202044253-c0ff88ab-ae1c-440d-a66e-acbd887d2d42.PNG">
+</div>
+
+>Tabla con el usuario modificado
+
