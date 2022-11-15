@@ -47,6 +47,32 @@ Ya que se haya presionado el botón "Eliminar" podrás observar como la categor�
 
 >Tabla modificada 
 
+## Como editar una categoría 
+Para editar una categoría tendrás que presionar el botón con icono de "Lápiz" que se encuentra en la sección "Editar" dentro de la tabla de categorías:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201866585-03d1b560-31d0-4fc4-979b-e461bbc757ad.png">
+</div>
+
+>Botón para modificar una categoría  
+ 
+Una vez presionado se desplegara una ventana emergente en la cual podrás modificar la categoría correspondiente: 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201867045-6daa38b1-926e-40ef-8ae3-fceca7881b87.PNG">
+</div>
+
+>Ventana emergente para modificar una categoría 
+
+Ya que hayas modificado la categoría solo tendrás que presionar el botón "Modificar" y podrás ver como en la tabla la categoría aparece modificada:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201867598-8cd7e680-24b6-48f1-a227-5ff54e46ec7d.PNG">
+</div>
+
+>Categoría modificada 
+
+
 
 
 
