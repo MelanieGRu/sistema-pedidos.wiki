@@ -1,7 +1,7 @@
 # Índice 
 
 * [Home](https://github.com/MelanieGRu/sistema-pedidos/wiki)
-
+* [Inicio de sesion](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inicio-de-Sesión)
 * [Secciones ](https://github.com/MelanieGRu/sistema-pedidos/wiki/Secciones)
     * [Inicio](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inicio)
     * [Inventario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inventario)
