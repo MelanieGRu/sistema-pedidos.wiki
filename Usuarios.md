@@ -1,4 +1,4 @@
-En esta sección se podrá encontrar un formulario el cual tiene la función para crear usuarios los cuales se asignaran a diversos dependientes para que sean capaces de acceder al sistema. También podrás encontrar una tabla llamada "Cuentas Creadas" en la cual se desplegaran los diferentes usuarios junto con toda la información correspondiente de las mismas. 
+En esta sección se podrá encontrar un formulario el cual tiene la función de crear usuarios los cuales se asignaran a diversos dependientes para que sean capaces de acceder al sistema. También podrás encontrar una tabla llamada "Cuentas Creadas" en la cual se desplegaran los diferentes usuarios junto con toda la información correspondiente de las mismas. 
 
 ![usuarios1](https://user-images.githubusercontent.com/102711649/202039394-912f21b2-4fe3-4ed5-81f2-8fd7e52ea182.PNG)
 
