@@ -14,8 +14,12 @@ Como podrás observar, al inicio de las tarjetas de pedidos se encuentran 2 boto
 >Botones de acción sobre los pedidos 
 
 ## Rechazar un pedido 
-Para rechazar un pedido tendrás que hacer clic en el botón rojo llamado "rechazar" que puedes observar en la sección [Acciones], una vez presionado se te desplegara una ventana emergente en la que tendrás que escribir la razón por la que el pedido fue rechazado, una vez hayas terminado deberás presionar el botón "Rechazar" el cual se encuentra en la ventana emergente.
+Para rechazar un pedido tendrás que hacer clic en el botón rojo llamado "rechazar" que puedes observar en la sección [Acciones](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos#acciones), una vez presionado se te desplegara una ventana emergente en la que podrás que escribir un comentario con la razón por la que el pedido fue rechazado (este comentario es opcional), una vez hayas terminado deberás presionar el botón "Rechazar" el cual se encuentra en la ventana emergente.
 
-![pedido_rechazado](https://user-images.githubusercontent.com/102711649/201873594-65676a9b-ab1c-4bc7-a186-1f02b64a639e.PNG)
+ <div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201873594-65676a9b-ab1c-4bc7-a186-1f02b64a639e.PNG">
+</div>
+
+>Ventana emergente para rechazar pedidos.
 
   
