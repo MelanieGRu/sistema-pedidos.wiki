@@ -4,5 +4,5 @@ Una vez que se accede al sistema la primera pantalla que aparecerá será el for
 
 > Pantalla de Log In
 
-Ya que se introducen los datos necesarios, se tendrá accesos al sistema. 
+Ya que se introducen los datos necesarios, se tendrá acceso total al sistema. 
 
