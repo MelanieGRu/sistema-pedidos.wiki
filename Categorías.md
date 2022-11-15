@@ -21,3 +21,34 @@ Una vez que ya hayas nombrado a la nueva categoría solo tendrás que presionar 
 </div>
 
 >Categoría creada 
+
+## Como eliminar una categoría 
+Para eliminar una categoría tendrás que hacer clic en el icono de "bote de basura" que se encuentra en la sección editar que se encuentra en la tabla de categorías:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201862874-bd7be266-56e0-4a0c-ba9d-f08a9aa2c747.png">
+</div>
+
+>Icono "Bote de basura"
+
+Una vez presionado, aparecerá una ventana emergente la cual te preguntara si estas seguro en eliminar la categoría, si quieres finalizar con la eliminación presiona el botón "Eliminar": 
+ 
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201863472-66d4cd5e-cf42-454d-a487-14e2a9a9f161.PNG">
+</div>
+
+>Ventana emergente para eliminar una categoría 
+
+Ya que se haya presionado el botón "Eliminar" podrás observar como la categoría correspondiente desapareció de la tabla principal: 
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201863895-ea0d7b26-ba0c-4b70-b171-f4e31d16c5a2.PNG">
+</div>
+
+>Tabla modificada 
+
+
+
+
+
+
