@@ -6,7 +6,8 @@ Para poder navegar por las diferentes secciones el lado izquierdo de tu pantalla
 <div align="center" >
 <img width="244" height="463" src="https://user-images.githubusercontent.com/102711649/201837093-ab48a400-09ef-425f-9907-87323206aeba.PNG">
 
- >Menú u Navegador 
+
 </div>
 
+>Menú u Navegador 
  
