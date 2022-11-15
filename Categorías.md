@@ -1,4 +1,4 @@
-En esta sección se pueden crear diversas categorías con las cuales se pueden catalogar y agrupar objetos específicos que se encuentren dentro del inventario, todas las categorías existentes se desplegaran en una tabla en una tabla.
+En esta sección se pueden crear diversas categorías con las cuales se pueden catalogar y agrupar objetos específicos que se encuentren dentro del inventario, todas las categorías existentes se desplegaran en una tabla.
 
 ![categorias](https://user-images.githubusercontent.com/102711649/201859177-ad15f3ee-821a-4aa5-b7a3-a5cb3c6b7cc2.PNG)
 >Pantalla categorías 
