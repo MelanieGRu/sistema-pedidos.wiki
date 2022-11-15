@@ -1,0 +1,15 @@
+En esta sección se desplegaran en forma de tarjetas los pedidos que los usuarios envíen a través de el [sistema-tienda](https://github.com/MelanieGRu/sistema-tienda) , básicamente aquí se almacenaran requerimientos inexistente, comentarios o objetos faltantes en el inventario. 
+
+![pedidos](https://user-images.githubusercontent.com/102711649/201868577-4c1d857b-944b-48c8-be47-da78dc5563f7.PNG)
+
+>Pantalla Pedidos 
+
+## Acciones 
+Como podrás observar, al inicio de las tarjetas de pedidos se encuentran 2 botones, el botón "Rechazar" y el botón "Aceptar" ambos realizan acciones que permiten mantener cierta comunicación entre administrador-usuario para poder agilizar el flujo de información con respecto al inventario. 
+
+ <div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201870679-285f4ba8-18d1-40d5-864b-5bba78e6749e.png">
+</div>
+
+>Botones de acción sobre los pedidos 
+
