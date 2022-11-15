@@ -13,4 +13,5 @@
        * [Como eliminar una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-eliminar-una-categoría)
        * [Como editar una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-editar-una-categoría)
     * [Pedidos](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos)
+       * [Rechazar un pedido](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos#rechazar-un-pedido)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-pedidos/wiki/Contáctanos)
