@@ -16,5 +16,6 @@
        * [Rechazar un pedido](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos#rechazar-un-pedido)
        * [Aceptar un pedido](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos#aceptar-un-pedido)
     * [Usuarios](https://github.com/MelanieGRu/sistema-pedidos/wiki/Usuarios)
+       * [Como crear un usuario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Usuarios#como-crear-un-usuario)
 * [Contáctanos](https://github.com/MelanieGRu/sistema-pedidos/wiki/Contáctanos)
 
