@@ -30,5 +30,14 @@ Una vez hayas presionado "rechazar" en la ventana emergente, la tarjeta cambiara
 
 >Tarjeta de un pedido rechazado
 
-  
+## Aceptar un pedido 
+Para aceptar un pedido tendrás que hacer clic en el botón rojo llamado "Aceptar" que puedes observar en la sección [Acciones](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos#acciones), una vez presionado se te desplegara una ventana emergente en la que podrás que escribir un comentario con la razón por la que el pedido fue Aceptado (este comentario es opcional), una vez hayas terminado deberás presionar el botón "Aceptar" el cual se encuentra en la ventana emergente:
+
+<div align="center" >
+<img src="https://user-images.githubusercontent.com/102711649/201876096-8e5a2de9-52ab-4673-955b-749218d99c29.PNG">
+</div>
+
+>Ventana emergente para aceptar pedidos.
+
+
 
