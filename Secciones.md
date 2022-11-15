@@ -11,3 +11,4 @@ Para poder navegar por las diferentes secciones el lado izquierdo de tu pantalla
 
 >Menú u Navegador 
  
+Debajo del navegador podrás encontrar el botón "Cerrar Sesión" el cual sirve como su nombre lo indica cerrar la sesión del usuario actual para poder entrar al sistema con una cuenta diferente. 
