@@ -9,7 +9,7 @@
        * [Como eliminar un elemento del inventario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inventario#como-eliminar-un-objeto-del-inventario)
        * [Como editar un elemento del inventario](https://github.com/MelanieGRu/sistema-pedidos/wiki/Inventario#como-editar-un-elemento-del-inventario)
     * [Categorías](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías)
-       * [Como editar una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-crear-una-categoría)
+       * [Como crear una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-crear-una-categoría)
        * [Como eliminar una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-eliminar-una-categoría)
        * [Como editar una categoría](https://github.com/MelanieGRu/sistema-pedidos/wiki/Categorías#como-editar-una-categoría)
     * [Pedidos](https://github.com/MelanieGRu/sistema-pedidos/wiki/Pedidos)
