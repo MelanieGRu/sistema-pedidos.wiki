@@ -2,7 +2,7 @@ Una vez que se accede al sistema la primera pantalla que aparecerá será el for
 
 ![login](https://user-images.githubusercontent.com/102711649/201834991-17c439f8-ce0b-4f43-89eb-99485e061fa0.PNG)
 
-> Pantalla de Log In
+> Pantalla de Inicio de Sesión 
 
 Ya que se introducen los datos necesarios, se tendrá acceso total al sistema. 
 
